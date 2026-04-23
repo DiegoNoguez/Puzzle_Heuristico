@@ -1,0 +1,4 @@
+backend/.dev
+backend/puzzle_api/puzzle_api/__pycache__
+backend/puzzle_api/solver/__pycache__
+backend/puzzle_api/solver/migrations/__pycache__
